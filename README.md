@@ -1,5 +1,7 @@
 # lightdrift-libraw
 
+![LibRaw brand](docs/brand/logo.svg)
+
 Decode camera RAW files, inspect photographic metadata, extract thumbnails,
 and render web-ready images from Node.js—without installing LibRaw yourself.
 
